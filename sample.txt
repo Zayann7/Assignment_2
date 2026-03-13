@@ -1,0 +1,2 @@
+Hello getting my hands dirty in python
+Python is such an easy and fun to learn language
